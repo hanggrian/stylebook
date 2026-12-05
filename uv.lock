@@ -187,14 +187,14 @@ wheels = [
 
 [[package]]
 name = "blinter"
-version = "1.1.43"
+version = "1.1.76"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "charset-normalizer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/39/2c/527e3485140fe2af5cc9828c78b59c61f6d485b18f05d8110c30157a6b29/blinter-1.1.43.tar.gz", hash = "sha256:fc51ecf034fd297e64a9cf49763ef7574167445d1e0d8038b77ab19aeb9a8b08", size = 167883, upload-time = "2026-10-19T21:06:27.947Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/72/ff4953ab54e8665941c7ca62abb568ccde39e5a917ec1b765cf166ed98e1/blinter-1.1.76.tar.gz", hash = "sha256:ae9999fb89119aa68b7a7e6fc5f0911bad77f95c634fd7d133e218aa2958b03e", size = 539548, upload-time = "2026-12-05T13:03:56.728Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9c/a0/6ad733023e22ccb49511a8e67b138a41d75df17f2b8b78a77fe1735ca0d2/blinter-1.1.43-py3-none-any.whl", hash = "sha256:5cc1ee6f4bbd9abd0608a9462aebf53d0a2dd59c76f4e559e85f30e8339f74f5", size = 183622, upload-time = "2026-10-19T21:06:26.419Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/fa/d97b63a6da34f93eb533d9f274582c5f194ce8de9d989c7e044907e9ca01/blinter-1.1.76-py3-none-any.whl", hash = "sha256:34a4784ab275f3ba1e153726045ba2849a1254414a2ada0088c423115a93be52", size = 230737, upload-time = "2026-12-05T13:03:55.248Z" },
 ]
 
 [[package]]
@@ -1714,7 +1714,7 @@ yamllint = [
 requires-dist = [
     { name = "ansible-core", marker = "python_full_version >= '3.15' and extra == 'ansible-lint'", specifier = "==2.22.0rc1" },
     { name = "ansible-lint", marker = "extra == 'ansible-lint'", specifier = "==26.10.1" },
-    { name = "blinter", marker = "extra == 'blinter'", specifier = "==1.1.43" },
+    { name = "blinter", marker = "extra == 'blinter'", specifier = "==1.1.76" },
     { name = "cfn-lint", marker = "python_full_version < '3.15' and extra == 'cfn-lint'", specifier = "==1.57.2" },
     { name = "colorama" },
     { name = "dotenv-linter", marker = "extra == 'dotenv-linter'", specifier = "==0.9.0" },
